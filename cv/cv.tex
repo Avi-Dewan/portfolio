@@ -1,4 +1,4 @@
-\documentclass[a4paper,11pt]{article}
+\documentclass[a4paper,10pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -18,99 +18,72 @@
 
 \input{glyphtounicode}
 
-\usepackage[sfdefault]{inter} 
+\usepackage[sfdefault]{inter}
 \usepackage[T1]{fontenc}
 
-
 \pagestyle{fancy}
-\fancyhf{} 
+\fancyhf{}
 \fancyfoot{}
 \setlength{\footskip}{10pt}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-\addtolength{\oddsidemargin}{0.0in}
-\addtolength{\evensidemargin}{0.0in}
-\addtolength{\textwidth}{0.0in}
-\addtolength{\topmargin}{0.2in}
-\addtolength{\textheight}{0.0in}
+\addtolength{\oddsidemargin}{-0.2in}
+\addtolength{\evensidemargin}{-0.2in}
+\addtolength{\textwidth}{0.4in}
+\addtolength{\topmargin}{-0.25in}
+\addtolength{\textheight}{0.5in}
 
-%\raggedbottom
+\raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}{
   \it\vspace{3pt}
-}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+}{}{0em}{}[\color{black}\titlerule\vspace{-2pt}]
 
 \pdfgentounicode=1
 
 \newcommand{\resumeItem}[1]{
-  \item{
-    {#1 \vspace{-4pt}}
-  }
+  \item #1
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \vspace{-1pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small #3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-10pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
-\newcommand{\resumeSubheadingTwolines}[5]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #3 \\
-      \textbf{#2} &  \\
-      \textit{\small #4} & \textit{\small #5} \\
-    \end{tabular*}\vspace{-10pt}
+\newcommand{\resumeSubrole}[2]{
+  \vspace{3pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small #1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-1pt}
 }
 
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-3pt}}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in, itemsep=1pt, parsep=0pt, topsep=3pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
 
 \begin{document}
 
-
+%-----------HEADER-----------
 \begin{center}
-    {\huge Avi Dewan} \\ \vspace{2pt}
-    
-    \large{\myhy{mailto:avidewan07@gmail.com}{Email: avidewan07@gmail.com}} | 
-    \large{\myhy{https://github.com/Avi-Dewan}{Github}} | 
-    \myhy{https://www.linkedin.com/in/avi-dewan/}{LinkedIn} |
-    \myhy{https://avi-dewan.github.io/portfolio/}{Portfolio}\\ 
-    \large{Location: Dhaka, Bangladesh | Phone: +880-1551966907}
+    {\LARGE \textbf{Avi Dewan}} \\ \vspace{4pt}
+    \small{Software Engineer, Therap BD Ltd | Dhaka, Bangladesh} \\ \vspace{2pt}
+    \small{
+      \myhy{mailto:avidewan07@gmail.com}{avidewan07@gmail.com} |
+      \myhy{https://github.com/Avi-Dewan}{GitHub} |
+      \myhy{https://www.linkedin.com/in/avi-dewan/}{LinkedIn} |
+      \myhy{https://avi-dewan.github.io/portfolio/}{Portfolio}
+    }
 \end{center}
-
-
-
-%-----------EDUCATION-----------
-% Please list your current institution first and then past schools in reverse chronological order. No need for grades, etc. You do not need to include high school but may do so if there are accomplishments you would like to highlight.
-\section{Education}
-\resumeSubHeadingListStart
-
-    \resumeSubheading
-        {Bangladesh University of Engineering and Technology}{Feb 2020 -- March 2025}
-        {Undergraduate, Department of Computer Science and Engineering}{Dhaka, Bangladesh}
-        \begin{itemize}
-            \item Current CGPA: 3.57
-        \end{itemize}
-        
-    \resumeSubheading
-        {Notre Dame College}{June 2017 -- May 2019}
-        {Higher Secondary Certificate in Science}{Dhaka, Bangladesh}
-        \begin{itemize}
-            \item GPA: 5.00/5.00
-        \end{itemize}
-
-\resumeSubHeadingListEnd
-
+\vspace{-6pt}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
@@ -120,27 +93,29 @@
         {Therap BD Ltd}{Dhaka, Bangladesh}
         {Software Engineer}{April 2026 -- Present}
         \resumeItemListStart
-            \small\resumeItem{Redesigned core application from monolithic to microservices architecture using Apache Kafka to decouple services, improving system reliability, fault isolation, and independent service scalability.}
-            \small\resumeItem{Incorporated automated CI/CD pipelines with GitHub Workflows, accelerating multi-service integration and reducing development turnaround by 20\%.}
-            \small\resumeItem{Utilized Helm for Kubernetes package management, HashiCorp Vault for secrets management within K8s, and Terraform with Ansible for infrastructure provisioning and configuration.}
+            \small\resumeItem{Architected a centralized Knowledge Base platform with an Admin UI and automated ingestion pipelines across heterogeneous enterprise documents, backed by a vector database, API-key authentication, and an MCP (Model Context Protocol) server layer.}
+            \small\resumeItem{Built a RAG-powered AI Support Agent consuming the Knowledge Base via MCP, implementing LLM guardrails, prompt-injection/jailbreak defense, and strict data-privacy boundaries.}
+            \small\resumeItem{Integrated seamless AI-to-human escalation with the existing live-support system inside a unified chat UI, automating tier-1 resolution while preserving instant handoff to human agents.}
+            \small\resumeItem{Built end-to-end automation tests for the authentication service using Playwright, leveraging AI tooling (Gemini CLI) for rapid test generation.}
+            \small\resumeItem{Dockerized two production services across all environments (development, staging, production), standardizing deployments and eliminating environment-specific issues.}
         \resumeItemListEnd
 
-    \resumeSubheading
-        {Therap BD Ltd}{Dhaka, Bangladesh}
+    \resumeSubrole
         {Associate Software Engineer}{April 2025 -- March 2026}
         \resumeItemListStart
-            \small\resumeItem{Modernized backend architecture from legacy Oracle Forms to Spring Boot 3, enhancing performance, security, and RESTful API integration while cutting maintenance overhead.}
-            \small\resumeItem{Migrated primary database from Oracle to PostgreSQL, achieving a 70\% reduction in database licensing and operational costs.}
-            \small\resumeItem{Deployed cloud ERP backend and database on Azure Cloud using Azure Kubernetes Service (AKS), Container Registry (ACR), and NGINX, improving uptime and reliability by 20\% and reducing infrastructure costs by 30\%.}
+            \small\resumeItem{Co-built a full-stack learning platform in a 2-month, 5-person capstone using two Spring Boot backends (Learners \& Teachers), Kafka, Hazelcast, NGINX reverse proxy, and a file server; presented to leadership.}
+            \small\resumeItem{Extracted a tightly coupled shared library from the monolith into an independent authentication microservice, enabling fully isolated builds and deployments.}
+            \small\resumeItem{Resolved cross-service production bugs across multiple servers, utilizing AI-assisted tooling for accelerated debugging and code analysis.}
+            \small\resumeItem{Completed intensive training on Java, Spring MVC, Spring Boot, clean architecture, and enterprise software engineering best practices.}
         \resumeItemListEnd
 
     \resumeSubheading
-        {ICT Cell, BUET}{Dhaka, Bangladesh}
-        {Junior Backend Developer}{Oct 2021 -- Mar 2023}
+        {Montola School}{Dhaka, Bangladesh}
+        {Full-Stack Developer}{Nov 2025 -- Present}
         \resumeItemListStart
-            \small\resumeItem{Architected and developed the central university recruitment and job portal for BUET to eliminate manual bookkeeping, serving over 10,000 applicants.}
-            \small\resumeItem{Engineered candidate application scrutiny workflow, reducing recruitment life cycle from 3 months to 1 week.}
-            \small\resumeItem{Automated system deployments using GitHub Actions, cutting release overhead by 50\%.}
+            \small\resumeItem{Single-handedly architected and developed a school management platform using Spring Boot, PostgreSQL (Neon DB), and Next.js with Tailwind CSS.}
+            \small\resumeItem{Built an administrative dashboard for teachers to manage students, attendance, and academic records, along with a student portal for accessing grades and resources.}
+            \small\resumeItem{Deployed the frontend on Vercel and the backend as a Dockerized service on Render with CI/CD pipelines; shipped 2 releases ahead of public launch.}
         \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -148,216 +123,95 @@
 
 %-----------SKILLS-----------
 \section{Skills}
-\resumeSubHeadingListStart
-\resumeSubheading
-        {Programming Languages}{}
-        {C, C++, Java, Python, JavaScript, TypeScript, SQL, Bash}{}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=0pt]
+    \small\item \textbf{Languages:} Java, JavaScript, Python, C, C++, Bash
+    \small\item \textbf{Backend:} Spring Boot, Spring MVC, Node.js, Express.js, Next.js
+    \small\item \textbf{AI \& Search Systems:} RAG, MCP , Vector Databases, LLM Guardrails, ML Evaluation
+    \small\item \textbf{Frontend:} React, Svelte, Tailwind CSS, Bootstrap, p5.js
+    \small\item \textbf{Databases \& Caching:} PostgreSQL, Oracle, MySQL, Redis, Hazelcast
+    \small\item \textbf{DevOps \& Tools:} Docker, Zot Registry, NGINX, Git
+    \small\item \textbf{AI Tools:} Gemini CLI, Claude Code, Antigravity, Command-Code CLI
+\end{itemize}
+\vspace{-4pt}
 
-\vspace{0.25cm}
-
-\resumeSubheading
-        {Frameworks \& Libraries}{}
-        {Spring Boot 3, Hibernate, React.js, Next.js, Svelte.js, Node.js, Express.js, p5.js, PyTorch}{}
-
-\vspace{0.25cm}
-
-\resumeSubheading
-        {Databases \& Messaging}{}
-        {PostgreSQL, MySQL, MongoDB, Oracle, Apache Kafka}{}
-
-\vspace{0.25cm}
-
-\resumeSubheading
-        {Cloud, DevOps \& Testing}{}
-        {Docker, Kubernetes (AKS), Helm, Terraform, Ansible, HashiCorp Vault, GitHub Actions, Azure, JUnit 5, Testcontainers, K6}{}
-
-\resumeSubHeadingListEnd
-
-%-----------Competition EXPERIENCE-----------
-\section{Achievements}
-\resumeSubHeadingListStart
-
-\resumeSubheading
-        {Champion}{}
-        {SUST DL Enigma}{Feb 2024}
-      \resumeItemListStart
-        \small\resumeItem{\textbf{Road Object Detection}: Images of roads across 9 districts are given as a dataset. Our task was to build a robust model to accurately detect various vehicles and people on the road. We achieved mAP score of .66 }
-        \resumeItem{\myhy{https://www.kaggle.com/competitions/dl-enigma-10-sust-cse-carnival-2024}{Competition link},  \myhy{https://drive.google.com/file/d/1SGG2QQCKbkogNWhw9Hq_zKgN8ptheEYq/view}{Solution Paper} and \myhy{https://drive.google.com/file/d/1B8-LQVzQ1iuH58haV7a92isS6tTr36nT/view}{Presentation}}
-\resumeItemListEnd
-
-\resumeSubheading
-    {Participation}{}
-    {}{}
-    \resumeItemListStart
-        \small\resumeItem{I actively participated in various competitions throughout my undergraduate life, including \textbf{Capture The Flag (CTF)} and \textbf{Game Jam} and \textbf{Hackathon} events. Notable ones include:
-        \begin{itemize}
-            \item Ranked 5th in \textbf{BUET CSE FEST Game Jam 2023}, Dhaka, Bangladesh (July 2023)
-            \item Finalist in \textbf{IUT National ICT Fest GameJam 2024}, Dhaka, Bangladesh (April 2024)
-            \item Ranked 11th among 30 onsite teams in \textbf{Inter University CTF, BUET CSE FEST 2023}, Dhaka, Bangladesh (July 2023)
-        \end{itemize}}
-    \resumeItemListEnd
-\resumeSubHeadingListEnd
 
 %-----------PROJECTS-----------
 \section{Projects}
 \resumeSubHeadingListStart
-\resumeSubheading
-        {Conference Management System}{}
-        {A website to effectively manage conferences.}{\myhy{https://github.com/Avi-Dewan/Conference-Management-System}{Github}}
-        \vspace{2pt}
-      \resumeItemListStart
-        \small\resumeItem{This website gives an easy interface to create conferences; submit papers, posters; assign reviewers; give reviews and manage all these effectively }
-        \small\resumeItem{Tech stack: Svelte, Express, PostgreSQL }
-      
-    \resumeItemListEnd
 
-\resumeSubheading
-        {Playware}{}
-        {A website to buy, sell, and subscribe to games}{\myhy{https://github.com/Avi-Dewan/Playware}{Github}}
-        \vspace{2pt}
-    \resumeItemListStart
-        \small\resumeItem{This website facilitates the easy release of games for developers and publishers, easy download, wishlist, rating, and a subscription system for users.}
-        \small\resumeItem{Tech stack: React, Express, MySQL}
-    \resumeItemListEnd
+    \resumeSubheading
+        {Conference Management System}{2024}
+        {Svelte.js, Express.js, PostgreSQL}{\myhy{https://github.com/Avi-Dewan/Conference-Management-System}{GitHub}}
+        \resumeItemListStart
+            \small\resumeItem{Web platform to organize academic conferences, paper/poster submissions, reviewer assignments, and peer reviews.}
+        \resumeItemListEnd
 
+    \resumeSubheading
+        {Playware}{2022}
+        {Express.js, React, PostgreSQL}{\myhy{https://github.com/Avi-Dewan/Playware}{GitHub}}
+        \resumeItemListStart
+            \small\resumeItem{Full-stack game store supporting game publishing, downloads, wishlists, ratings, and subscriptions.}
+        \resumeItemListEnd
 
-% \resumeSubheading
-%         {Simplified C compiler}{}
-%         {C compiler which converts source code to x86 machine code}{}
-%     \resumeItemListStart
-%         \small\resumeItem{The basic compiler supports arithmetic operators(+.-.*./,\%), relational operators(<,<=,>,>=,!), loops, if-else branching and can be extended for bitwise operators.}
-%         \small\resumeItem{Tech stack: Flex, Bison, C++}
-%     \resumeItemListEnd
+    \resumeSubheading
+        {Football Club Player Management System}{2021}
+        {Java, JavaFX, Networking}{\myhy{https://github.com/Avi-Dewan/Football-Manager---2021}{GitHub} | \myhy{https://www.youtube.com/watch?v=RuEa_5_9uq4}{Demo}}
+        \resumeItemListStart
+            \small\resumeItem{Real-time networked desktop transfer-market simulator built with Java sockets and multithreading.}
+        \resumeItemListEnd
 
-\resumeSubheading
-        {Football Club Player Management System}{}
-        {Desktop app for real-time player market}{\myhy{https://github.com/Avi-Dewan/Football-Manager---2021}{Github}}
-        \vspace{2pt}
-    \resumeItemListStart
-        \small\resumeItem{This app can be used to buy and sell players among different clubs. The updates are shown in real-time.}
-        \small\resumeItem{To show real-time updates, we had to use Java threading and networking. }
-        \small\resumeItem{Tech stack: Java, JavaFx, Java Networking}
-    \resumeItemListEnd
+    \resumeSubheading
+        {2D GameJam Games --- Lost in Gravity \& Food Pull}{2023 -- 2024}
+        {p5.js}{\myhy{https://github.com/Asib27/SaveYouFromYou}{Lost in Gravity} (\myhy{https://www.youtube.com/watch?v=hLj8GyflLBk}{Demo}) | \myhy{https://github.com/Avi-Dewan/foodPull}{Food Pull}}
+        \resumeItemListStart
+            \small\resumeItem{Built two 2D gravity-physics games for BUET CSE Fest (2023) and IUT ICT Fest (2024) GameJams using a shared custom gravity and collision engine.}
+        \resumeItemListEnd
 
+    \resumeSubheading
+        {Pacman}{2020}
+        {C, OpenGL}{\myhy{https://github.com/Avi-Dewan/Pacman}{GitHub} | \myhy{https://www.youtube.com/watch?v=K1Sk-ufnB8k}{Demo}}
+        \resumeItemListStart
+            \small\resumeItem{Classic Pacman clone built from scratch using iGraphics (OpenGL wrapper) with custom physics and menu navigation.}
+        \resumeItemListEnd
 
-\resumeSubheading
-        {Lost in Gravity (SaveYouFromYou)}{}
-        {2D game}{\myhy{https://github.com/Asib27/SaveYouFromYou}{Github}}
-        \vspace{2pt}
-    \resumeItemListStart
-        \small\resumeItem{You have to take the astronaut home using the force of gravity but with a twist, you cannot touch the astronaut.}
-        \small\resumeItem{Tech stack: p5js}
-    \resumeItemListEnd
-    
-\resumeSubheading
-        {FoodPull}{}
-        {2D game}{\myhy{https://github.com/Avi-Dewan/foodPull}{Github}}
-        \vspace{2pt}
-    \resumeItemListStart
-        \small\resumeItem{Using gravity you have to pull foods in the basket as required in the recipe spells while not touching the basket. You also have to collect spells (fire, water ) to finish cooking as instructed in the recipe. }
-        \small\resumeItem{It used the gravity and collision mechanism written in 2nd game: SaveYouFromYou}
-        \small\resumeItem{Tech stack: p5js}
-    \resumeItemListEnd
-    
-\resumeSubheading
-        {Pacman}{}
-        {A clone of classic Pacman game}{\myhy{https://github.com/Avi-Dewan/Pacman}{Github}}
-        \vspace{2pt}
-    \resumeItemListStart
-        \small\resumeItem{Implemented a basic Pacman game using Igraphics (wrapper for OpenGL) without a game engine. Ground-up implementation of menu navigation and physics.}
-        \small\resumeItem{Tech stack: OpenGL, C}
-    \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 
-
-%-----------RESEARCH EXPERIENCE (COMMENTED OUT)-----------
-% \section{Research Experience}
-% \resumeSubHeadingListStart
-%
-% \resumeSubheadingTwolines
-%         {Hybridizing Reinforcement Learning and Metaheuristics to design} {robust optimization framework, BUET}{Present}
-%         {Neural Combinatorial Optimization}{}
-%       \resumeItemListStart
-%         \small\resumeItem{We aim to solve computational optimization problems such as DVRP(Dynamic Vehicle Routing Problem), TSP(Travelling Salesman Problem) using deep reinforcement learning and different meta-heuristic techniques such as ant colony, evolutionary algorithm etc.}
-%         \small\resumeItem{I am pursuing an undergraduate thesis in this topic under the supervision of Dr. Muhammad Ali Nayeem, Assistant Professor, BUET, Dhaka }
-%     \resumeItemListEnd
-%
-% \resumeSubheading
-%         {Novel Class Discovery }{Present}
-%         {Computer Vision}{}
-%       \resumeItemListStart
-%         \small\resumeItem{We aim to discover new semantic classes in an unlabelled data set by leveraging the knowledge acquired from another labeled data set where it is assumed that the classes in the labeled and unlabeled set are disjoint. }
-%         \small\resumeItem{I am working in this topic under the supervision of Dr. Avijoy Chakma, Assistant Professor, Computer Science, Bowie State University, Maryland, USA }
-%     \resumeItemListEnd
-%
-% \resumeSubHeadingListEnd
-
-
-%-----------EXTRA CURRICULAR-----------
-\section{Extra Curricular}
+%-----------EDUCATION-----------
+\section{Education}
 \resumeSubHeadingListStart
-    \resumeSubheading
-        {Cultural Secretary}{Apr 2024  -- Present}
-        {Ankur International Students Chapter, BUET}{}
 
     \resumeSubheading
-        {Organizing Secretary}{2017  -- 2018}
-        {Notre Dame Art Club}{}
-      
+        {Bangladesh University of Engineering and Technology}{Feb 2020 -- March 2025}
+        {B.Sc. in Computer Science and Engineering}{CGPA: 3.57/4.00}
 
-    % \resumeSubheading
-    %   {Another job title}{Month Year -- Month Year}
-    %   {University, Company or Organization}{City Country}
-    %   \resumeItemListStart
-    %     \small\resumeItem{very short description of one thing you did}
-    %     \resumeItem{very short description of another thing you did}
-    %     \resumeItem{very short description if there was another thing you did}
-    %     \resumeItemListEnd
+    \resumeSubheading
+        {Notre Dame College, Dhaka}{2019}
+        {Higher Secondary Certificate (HSC) --- Board Scholarship}{GPA: 5.00/5.00}
+
+    \resumeSubheading
+        {Khagrachari Cantonment Public School \& College}{2017}
+        {Secondary School Certificate (SSC) --- Board Scholarship}{GPA: 5.00/5.00}
 
 \resumeSubHeadingListEnd
-% % % % % END OPTIONAL SECTION PROFESSIONAL EXPERIENCE % % % %
 
-% % OPTIONAL SECTION : DELETE FROM HERE UNTIL % % % % TO REMOVE
-% %-----------RESEARCH PRESENTATIONS-----------
-% \section{Research Presentations} 
-% % It is not expected that applicants will have items for this section, but if you have presented or published research findings, you are welcome to include them here
-% \begin{itemize}[leftmargin=0.15in, label={}]
-%     \normalsize{\item{
-%     {citation in your preferred format -- include all authors who contributed}{} \\
-%     {citation in your preferred format -- include all authors who contributed}{} 
-% }}
-%  \end{itemize}
-% % % % % END OPTIONAL SECTION RESEARCH PRESENTATIONS % % % %
 
-% % %-----------AWARDS & HONORS-----------
-% \section{Awards \& Honors} 
-% % This section can include academic achievements and honors as well as recognition in your community. Remove or add sections as needed.
-% \resumeSubHeadingListStart
-%     \resumeSubheading
-%     {Dean's List}{}
-%     {For academic excellence}{2nd and 3rd year}
-% \resumeSubHeadingListEnd
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+\resumeSubHeadingListStart
 
-%-----------SKILLS-----------
-\section{Others}
-% This section can include programming or spoken languages, text editing and general software knowledge, certifications, version control or project management tools, or other skills that might be relevant. You can include as many or as few as you like: delete or add as needed.  
-\begin{itemize}[leftmargin=0.15in, label={}]
-    \normalsize{\item{
-     \textbf{Language}{:Chakma(native), Bangla (native), English (intermediate)} \\
-    }}
- \end{itemize}
-%-----------SKILLS-----------
+    \resumeSubheading
+        {SUST DL Enigma --- Champion (mAP: 0.66)}{Feb 2024}
+        {Road Object Detection across 9 districts (Team QWERTY)}{Sylhet, Bangladesh}
 
-% %-----------OTHER INTERESTS-----------
-% \section{Other Interests}
-% % Also an optional section, for any hobbies, sports, artistic and musical pursuits, etc. that you would like to include. You can include as many or as few as you like: delete or add as needed. 
-% \begin{itemize}[leftmargin=0.15in, label={}]
-%     \normalsize{\item{
-%      \textbf{Heading, eg. "Athletics"}{: {tennis (club team captain)} } \\
-%       \textbf{Other heading}{: {the thing you want to include} } \\
-%     }}    
-%  \end{itemize}
-% % % % % END OPTIONAL SECTION OTHER INTERESTS % % % %
+    \resumeSubheading
+        {Game Jams --- BUET CSE FEST \& IUT ICT Fest}{2023 -- 2024}
+        {5th Place (BUET 2023) \& Finalist (IUT 2024)}{Dhaka, Bangladesh}
+
+    \resumeSubheading
+        {Inter University CTF, BUET CSE FEST 2023}{July 2023}
+        {Ranked 11th / 30 Onsite Teams (Top 30 of 153 prelim teams)}{Dhaka, Bangladesh}
+
+\resumeSubHeadingListEnd
 
 \end{document}

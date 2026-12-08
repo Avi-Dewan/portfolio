@@ -63,8 +63,10 @@
     {
       "title": "AI Tools",
       "badges": [
-        { "alt": "Gemini CLI",  "src": "https://img.shields.io/badge/Gemini_CLI-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white" },
-        { "alt": "Antigravity", "src": "https://img.shields.io/badge/Antigravity-%23000000.svg?style=for-the-badge&logo=google&logoColor=white" }
+        { "alt": "Gemini CLI",       "src": "https://img.shields.io/badge/Gemini_CLI-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white" },
+        { "alt": "Antigravity",      "src": "https://img.shields.io/badge/Antigravity-%23000000.svg?style=for-the-badge&logo=google&logoColor=white" },
+        { "alt": "Claude Code",      "src": "https://img.shields.io/badge/Claude_Code-%23D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white" },
+        { "alt": "Command-Code CLI", "src": "https://img.shields.io/badge/Command--Code_CLI-%231F2937.svg?style=for-the-badge" }
       ]
     }
   ]
