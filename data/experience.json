@@ -9,6 +9,9 @@
           "period": "April 2026 - Present",
           "location": "Dhaka, Bangladesh",
           "bullets": [
+            "Architected a centralized Knowledge Base platform with an Admin UI and automated ingestion pipelines across heterogeneous enterprise documents, backed by a vector database, API-key authentication, and an MCP (Model Context Protocol) server layer",
+            "Built a RAG-powered AI Support Agent consuming the Knowledge Base via MCP, implementing LLM guardrails, prompt-injection/jailbreak defense, and strict data-privacy boundaries",
+            "Integrated seamless AI-to-human escalation with the existing live-support system inside a unified chat UI, enabling automated tier-1 resolution while preserving instant handoff to human agents",
             "Built end-to-end automation tests for the authentication service using Playwright, leveraging AI tooling (Gemini CLI) for rapid test generation",
             "Dockerized two production services across all environments (development, staging, production), standardizing deployments and eliminating environment-specific issues"
           ]

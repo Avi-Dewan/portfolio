@@ -52,6 +52,15 @@
       ]
     },
     {
+      "title": "AI & Search Systems",
+      "badges": [
+        { "alt": "RAG",                         "src": "https://img.shields.io/badge/RAG-%234B32C3.svg?style=for-the-badge" },
+        { "alt": "Model Context Protocol (MCP)", "src": "https://img.shields.io/badge/MCP_(Model_Context_Protocol)-%23111111.svg?style=for-the-badge" },
+        { "alt": "Vector Databases",            "src": "https://img.shields.io/badge/Vector_Databases-%230072C6.svg?style=for-the-badge" },
+        { "alt": "LLM Guardrails",              "src": "https://img.shields.io/badge/LLM_Guardrails-%2325A162.svg?style=for-the-badge" }
+      ]
+    },
+    {
       "title": "AI Tools",
       "badges": [
         { "alt": "Gemini CLI",  "src": "https://img.shields.io/badge/Gemini_CLI-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white" },
