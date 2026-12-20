@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Montola School",
+      "image": "./assets/images/montola.png",
+      "live": "https://www.montolaschool.com",
+      "github": "",
+      "youtube": "",
+      "tags": ["Spring Boot", "Next.js", "PostgreSQL", "AWS S3", "MCP"],
+      "year": "2025 – Present",
+      "description": "Online learning management system and digital resource shop serving students in the Chittagong Hill Tracts, Bangladesh. Built with Java 21, Spring Boot 3.5, PostgreSQL (Neon), Flyway, AWS S3 PDF delivery, Resend, and a Next.js 16 / React 19 / TypeScript frontend (Docker on Render + Vercel). Supports courses, quizzes, progress tracking, payments, notices, care leads, and an embedded MCP server with scoped API-key auth and a two-stage human-in-the-loop preview and approval workflow for content publishing."
+    },
+    {
+      "title": "JLPTVerse",
+      "image": "./assets/images/jlptverse.svg",
+      "live": "https://jlptverse.pages.dev",
+      "github": "",
+      "youtube": "",
+      "tags": ["Astro", "Cloudflare Pages", "Turso", "Drizzle ORM", "Tailwind CSS"],
+      "year": "2026",
+      "description": "Full-stack JLPT N5, N4, and N3 Japanese learning platform featuring 650+ kanji, 1,990+ vocabulary words, 320 grammar rules, 90+ reading passages, 75+ listening exercises, and 410 mock exam questions. Built with Astro static islands, Cloudflare Pages Functions, Turso (edge SQLite), Drizzle ORM, Google OAuth, Web Speech API TTS, SM-2 spaced repetition, kanji writing practice, server-side quiz answer validation, and an admin daily analytics dashboard."
+    },
+    {
       "title": "Conference Management System",
       "image": "./assets/images/conference.png",
       "github": "https://github.com/Avi-Dewan/Conference-Management-System",

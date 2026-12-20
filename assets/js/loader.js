@@ -266,11 +266,14 @@ function renderProjects(data) {
     const tagsHTML = p.tags.map(t => `<code class="tags">${t}</code>`).join('');
 
     let linksHTML = '';
+    if (p.live) {
+      linksHTML += `<a href="${p.live}" target="_blank" rel="noopener noreferrer" title="Live site" aria-label="Live site"><ion-icon name="globe-outline"></ion-icon></a>`;
+    }
     if (p.github) {
-      linksHTML += `<a href="${p.github}" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-github"></ion-icon></a>`;
+      linksHTML += `<a href="${p.github}" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a>`;
     }
     if (p.youtube) {
-      linksHTML += `<a href="${p.youtube}" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-youtube"></ion-icon></a>`;
+      linksHTML += `<a href="${p.youtube}" target="_blank" rel="noopener noreferrer" title="Demo video" aria-label="Demo video"><ion-icon name="logo-youtube"></ion-icon></a>`;
     }
 
     return `

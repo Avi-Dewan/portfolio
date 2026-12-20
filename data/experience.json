@@ -28,23 +28,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Montola School",
-      "icon": "trophy-outline",
-      "roles": [
-        {
-          "title": "Full-Stack Developer",
-          "period": "Nov 2025 - Present",
-          "location": "Dhaka, Bangladesh",
-          "bullets": [
-            "Single-handedly architected and developed a school management platform using Spring Boot, PostgreSQL (Neon DB), and Next.js with Tailwind CSS",
-            "Built an administrative dashboard for teachers to manage students, attendance, and academic records, along with a student portal for accessing grades and resources",
-            "Deployed the frontend on Vercel and the backend as a Dockerized service on Render, with CI/CD for seamless releases",
-            "Shipped 2 releases; currently finalizing bug fixes ahead of public launch"
-          ]
-        }
-      ]
     }
   ]
 }
