@@ -3,104 +3,49 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Avi's Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/me/avater2.jpeg" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
+  <title>Avi Dewan · Backend Engineer</title>
+  <meta name="description" content="Avi Dewan, backend engineer (Java, Spring Boot, RAG, MCP).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Avi Dewan · Backend Engineer">
+  <meta property="og:description" content="Java, Spring Boot, RAG and MCP.">
+  <meta property="og:url" content="https://avi-dewan.github.io/portfolio/">
+  <meta property="og:image" content="https://avi-dewan.github.io/portfolio/assets/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/images/me/avater2.jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css?v=2">
 </head>
 
 <body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR  (loaded from partials/sidebar.html)
-    -->
-    <div id="sidebar-container"></div>
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR  (loaded from partials/navbar.html)
-      -->
-      <div id="navbar-container"></div>
-
-      <!--
-        - #ABOUT  (loaded from partials/about.html)
-      -->
-      <div id="about-container"></div>
-
-      <!--
-        - #SKILLS  (loaded from partials/skills.html)
-      -->
-      <div id="skills-container"></div>
-
-      <!--
-        - #EDUCATION  (loaded from partials/education.html)
-      -->
-      <div id="education-container"></div>
-
-      <!--
-        - #ACHIEVEMENTS  (loaded from partials/achievements.html)
-      -->
-      <div id="achievements-container"></div>
-
-      <!--
-        - #EXPERIENCE  (loaded from partials/experience.html)
-      -->
-      <div id="experience-container"></div>
-
-      <!--
-        - #PROJECTS  (loaded from partials/projects.html)
-      -->
-      <div id="projects-container"></div>
-
-      <!--
-        - #PORTFOLIO  (loaded from partials/portfolio.html)
-      -->
-      <div id="portfolio-container"></div>
-
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#home">Avi Dewan</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Sections">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#about">About</a>
+      </nav>
     </div>
+  </header>
 
+  <main class="wrap">
+    <section id="home" class="hero"></section>
+    <section id="skills"></section>
+    <section id="experience"></section>
+    <section id="projects"></section>
+    <section id="education"></section>
+    <section id="about"></section>
+    <noscript><p>This page needs JavaScript. See <a href="https://github.com/Avi-Dewan">my GitHub</a>.</p></noscript>
   </main>
 
-
-  <!--
-    - partial loader — fetches each section's HTML and injects it,
-      then initializes the original script.js logic.
-  -->
-  <script src="./assets/js/loader.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <script src="./assets/js/loader.js?v=2"></script>
 </body>
 
 </html>

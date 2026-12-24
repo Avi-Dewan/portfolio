@@ -1,15 +1,17 @@
 {
   "name": "Avi Dewan",
   "title": "Software Engineer, Therap BD Ltd",
-  "avatar": "./assets/images/me/me7.jpg",
+  "avatar": "./assets/images/me/profile.jpg",
   "socialLinks": [
     {
       "url": "https://www.linkedin.com/in/avi-dewan/",
-      "icon": "logo-linkedin"
+      "icon": "logo-linkedin",
+      "label": "LinkedIn"
     },
     {
       "url": "https://github.com/Avi-Dewan",
-      "icon": "logo-github"
+      "icon": "logo-github",
+      "label": "GitHub"
     }
   ],
   "contacts": [
@@ -25,5 +27,11 @@
       "value": "Dhaka, Bangladesh",
       "isAddress": true
     }
-  ]
+  ],
+  "headline": "Backend Engineer · Java / Spring Boot · RAG & MCP",
+  "summary": "Software engineer at Therap BD building Java/Spring Boot backends and production AI systems (RAG, MCP, LLM guardrails). I also built Montola School and JLPTVerse on my own.",
+  "status": [
+    "Japanese: JLPT N5 · N4 result pending"
+  ],
+  "resumes": []
 }

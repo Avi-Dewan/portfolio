@@ -1,78 +1,101 @@
 {
+  "more": "https://github.com/Avi-Dewan",
   "items": [
     {
       "title": "Montola School",
       "image": "./assets/images/montola.png",
-      "live": "https://www.montolaschool.com",
-      "github": "",
-      "youtube": "",
-      "tags": ["Spring Boot", "Next.js", "PostgreSQL", "AWS S3", "MCP"],
       "year": "2025 – Present",
-      "description": "Online learning management system and digital resource shop serving students in the Chittagong Hill Tracts, Bangladesh. Built with Java 21, Spring Boot 3.5, PostgreSQL (Neon), Flyway, AWS S3 PDF delivery, Resend, and a Next.js 16 / React 19 / TypeScript frontend (Docker on Render + Vercel). Supports courses, quizzes, progress tracking, payments, notices, care leads, and an embedded MCP server with scoped API-key auth and a two-stage human-in-the-loop preview and approval workflow for content publishing."
+      "tags": [
+        "Spring Boot",
+        "Next.js",
+        "PostgreSQL",
+        "AWS S3",
+        "MCP"
+      ],
+      "live": "https://www.montolaschool.com",
+      "featured": true,
+      "role": "Built solo",
+      "summary": "A live learning platform and digital resource shop for students in the Chittagong Hill Tracts, Bangladesh.",
+      "problem": "Students need classes, chapters and study materials in one place, and whoever runs the platform needs to publish content safely, including with help from an AI assistant.",
+      "highlights": [
+        "Courses, quizzes, progress tracking, payments, notices and care leads.",
+        "PDF study materials delivered from AWS S3; email through Resend.",
+        "Database schema versioned with Flyway.",
+        "MCP admin server with scoped API keys (SHA-256) and a two-step preview and approval flow, so nothing an assistant drafts goes live without a person approving it."
+      ],
+      "architecture": {
+        "flow": [
+          [
+            {
+              "name": "Web app",
+              "detail": "Next.js 16, React 19 · Vercel"
+            },
+            {
+              "name": "AI assistant",
+              "detail": "Content authoring"
+            }
+          ],
+          [
+            {
+              "name": "REST API",
+              "detail": "Java 21, Spring Boot 3.5 · Docker on Render"
+            },
+            {
+              "name": "MCP admin server",
+              "detail": "Python · scoped keys, preview then approve"
+            }
+          ],
+          [
+            {
+              "name": "PostgreSQL",
+              "detail": "Neon · Flyway"
+            },
+            {
+              "name": "AWS S3",
+              "detail": "PDF files"
+            },
+            {
+              "name": "Resend",
+              "detail": "Email"
+            }
+          ]
+        ]
+      }
     },
     {
       "title": "JLPTVerse",
       "image": "./assets/images/jlptverse.svg",
-      "live": "https://jlptverse.pages.dev",
-      "github": "",
-      "youtube": "",
-      "tags": ["Astro", "Cloudflare Pages", "Turso", "Drizzle ORM", "Tailwind CSS"],
       "year": "2026",
-      "description": "Full-stack JLPT N5, N4, and N3 Japanese learning platform featuring 650+ kanji, 1,990+ vocabulary words, 320 grammar rules, 90+ reading passages, 75+ listening exercises, and 410 mock exam questions. Built with Astro static islands, Cloudflare Pages Functions, Turso (edge SQLite), Drizzle ORM, Google OAuth, Web Speech API TTS, SM-2 spaced repetition, kanji writing practice, server-side quiz answer validation, and an admin daily analytics dashboard."
+      "tags": [
+        "Astro",
+        "Cloudflare Pages",
+        "Turso",
+        "Drizzle ORM",
+        "Tailwind CSS"
+      ],
+      "live": "https://jlptverse.pages.dev",
+      "role": "Built solo",
+      "summary": "A study platform for JLPT N5 to N3: 650+ kanji, 1,990+ words, 320 grammar rules and 410 mock exam questions.",
+      "highlights": [
+        "SM-2 spaced repetition, kanji writing practice and text-to-speech.",
+        "Quiz answers validated on the server; Google sign-in saves progress.",
+        "Static Astro pages with Cloudflare Pages Functions and Turso (edge SQLite)."
+      ]
     },
     {
       "title": "Conference Management System",
       "image": "./assets/images/conference.png",
+      "year": "2024",
+      "tags": [
+        "Svelte js",
+        "Express js",
+        "PostgreSQL"
+      ],
       "github": "https://github.com/Avi-Dewan/Conference-Management-System",
-      "youtube": "",
-      "tags": ["Svelte js", "Express js", "PostgreSQL"],
-      "year": "2024",
-      "description": "Designed and implemented a web app that provides an easy interface to streamline the organization and management of academic conferences. The platform allows administrators, researchers, and reviewers to collaborate efficiently in a single, integrated environment.They create conferences; submit papers, posters; assign reviewers; give reviews and manage all these effectively."
-    },
-    {
-      "title": "Playware",
-      "image": "./assets/images/playware.png",
-      "github": "https://github.com/Avi-Dewan/Playware",
-      "youtube": "",
-      "tags": ["Express js", "React", "PostgreSQL"],
-      "year": "2022",
-      "description": "A comprehensive game store platform for releasing, purchasing, installing, subscribing, reviewing, and rating games, developed as a project for the Database Sessional in Level 1 Term 2."
-    },
-    {
-      "title": "Football Club Player Management System",
-      "image": "./assets/images/Football_club_manager.png",
-      "github": "https://github.com/Avi-Dewan/Football-Manager---2021",
-      "youtube": "https://www.youtube.com/watch?v=RuEa_5_9uq4",
-      "tags": ["Java", "JavaFX", "Networking"],
-      "year": "2021",
-      "description": "A desktop app to simulate real-time player market by networking. This app can be used to buy and sell players among different clubs. The updates are shown in real-time."
-    },
-    {
-      "title": "Lost in Gravity",
-      "image": "./assets/images/lost in gravity.png",
-      "github": "https://github.com/Asib27/SaveYouFromYou",
-      "youtube": "https://www.youtube.com/watch?v=hLj8GyflLBk",
-      "tags": ["p5 js"],
-      "year": "2023",
-      "description": "A 2D game developed for BUET CSE Fest GAMEJAM-2023. As a player, you have to take the astronaut home using the force of gravity but with a twist, you cannot touch the astronaut."
-    },
-    {
-      "title": "Food Pull",
-      "image": "./assets/images/Food pull.png",
-      "github": "https://github.com/Avi-Dewan/foodPull",
-      "youtube": "",
-      "tags": ["p5 js"],
-      "year": "2024",
-      "description": "Another 2D game built for IUT National ICT Fest GameJam 2024. Using gravity you have to pull foods in the basket as required in the recipe spells while not touching the basket. You also have to collect spells (fire, water ) to finish cooking as instructed in the recipe. It used the gravity and collision mechanism written in 2nd game: SaveYouFromYou"
-    },
-    {
-      "title": "Pacman",
-      "image": "./assets/images/pacman.jpeg",
-      "github": "https://github.com/Avi-Dewan/Pacman",
-      "youtube": "https://www.youtube.com/watch?v=K1Sk-ufnB8k",
-      "tags": ["C", "Open GL"],
-      "year": "2020",
-      "description": "Implemented a basic Pacman game using Igraphics (wrapper for OpenGL) without a game engine. Ground-up implementation of menu navigation and physics."
+      "summary": "A web app for running academic conferences.",
+      "highlights": [
+        "Administrators create conferences and assign reviewers; researchers submit papers and posters; reviewers give reviews."
+      ]
     }
   ]
 }
