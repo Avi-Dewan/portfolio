@@ -16,4 +16,4 @@
 - [ ] Confirm the Montola School problem statement and architecture diagram against the code.
 - [ ] Confirm the graph neural network line and the supervisor names in Research.
 - [ ] Add CV download buttons once PDFs exist.
-- [ ] Publish the `redesign-one-page` branch after review.
+- [x] Redesign published to `main` on 26 December 2026.
