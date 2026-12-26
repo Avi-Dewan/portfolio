@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "title": "Reinforcement learning and metaheuristics for routing problems",
+      "role": "Undergraduate thesis work · BUET",
+      "supervisor": "Dr. Muhammad Ali Nayeem, BUET",
+      "problem": "Solving combinatorial optimization problems such as the Travelling Salesman Problem and the Dynamic Vehicle Routing Problem.",
+      "approach": "Deep reinforcement learning combined with metaheuristics such as ant colony and evolutionary algorithms. A graph neural network embeds each problem instance, and the embedding is used to generate a heuristic for the search.",
+      "keywords": [
+        "Neural combinatorial optimization",
+        "Reinforcement learning",
+        "Graph neural networks"
+      ]
+    },
+    {
+      "title": "Novel class discovery in computer vision",
+      "role": "Remote research assistant (part-time)",
+      "supervisor": "Dr. Avijoy Chakma, Bowie State University",
+      "problem": "Discovering new semantic classes in unlabelled data using knowledge from a separate labelled set with different classes.",
+      "approach": "Self-supervised learning to build better representations of the samples, followed by clustering.",
+      "keywords": [
+        "Computer vision",
+        "Self-supervised learning",
+        "Clustering",
+        "Open-world learning"
+      ]
+    }
+  ]
+}

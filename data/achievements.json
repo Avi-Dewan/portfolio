@@ -9,7 +9,7 @@
           "location": "Sylhet, Bangladesh",
           "rank": "Champion",
           "date": "Feb 2024",
-          "description": "Our team QWERTY became champion in this road object detection competition. Images of roads across 9 districts are given as a dataset. Our task was to build a robust model to accurately detect various vehicles and people on the road. We achieved mAP score of .66"
+          "description": "Built a road object detection model for vehicles and people across images from 9 districts, reaching an mAP of 0.66 (team QWERTY)."
         }
       ]
     },

@@ -75,6 +75,17 @@ function projects(d) {
     <p>${link(d.more, 'More on GitHub ↗')}</p>`;
 }
 
+function research(d) {
+  return `<h2>Research</h2>${list(d.items, r => `
+    <article class="research-item">
+      <h3>${r.title}</h3>
+      <p class="muted">${r.role} · Supervisor: ${r.supervisor}</p>
+      <p><strong>Problem:</strong> ${r.problem}</p>
+      <p><strong>Approach:</strong> ${r.approach}</p>
+      ${chips(r.keywords)}
+    </article>`)}`;
+}
+
 function education(e, a) {
   return `<h2>Education</h2>${list(e.schools, s => `
     <article>
@@ -84,7 +95,7 @@ function education(e, a) {
     </article>`)}
     <h3 class="sub">Achievements</h3>
     <ul class="bullets">${list(a.sections.flatMap(s => s.entries), x =>
-      `<li><strong>${x.title}</strong>: ${x.rank} <span class="muted">(${x.date})</span></li>`)}</ul>`;
+      `<li><strong>${x.title}</strong>: ${x.rank} <span class="muted">(${x.date})</span>${x.description ? `<br>${x.description}` : ''}</li>`)}</ul>`;
 }
 
 const about = d => `<h2>About</h2>${list(d.paragraphs, p => `<p>${p}</p>`)}`;
@@ -102,8 +113,8 @@ function initMenu() {
 }
 
 async function load() {
-  const [p, s, x, pr, e, a, ab] = await Promise.all(
-    ['profile', 'skills', 'experience', 'projects', 'education', 'achievements', 'about']
+  const [p, s, x, pr, r, e, a, ab] = await Promise.all(
+    ['profile', 'skills', 'experience', 'projects', 'research', 'education', 'achievements', 'about']
       .map(async name => {
         const res = await fetch(`./data/${name}.json`, { cache: 'no-cache' });
         if (!res.ok) throw new Error(`Failed to load ${name}.json: ${res.status}`);
@@ -113,6 +124,7 @@ async function load() {
   $('skills').innerHTML = skills(s);
   $('experience').innerHTML = experience(x);
   $('projects').innerHTML = projects(pr);
+  $('research').innerHTML = research(r);
   $('education').innerHTML = education(e, a);
   $('about').innerHTML = about(ab);
   // The sections are empty until now, so jump to a linked section again.

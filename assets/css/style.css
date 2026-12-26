@@ -76,6 +76,8 @@ h4 { font-size: 16px; margin: 20px 0 6px; }
 .arrow { text-align: center; color: var(--muted); padding: 4px 0; }
 
 #education .chips { margin-top: 8px; }
+.research-item + .research-item { margin-top: 32px; }
+.research-item p { margin-bottom: 8px; }
 #about p { margin-bottom: 12px; }
 
 @media (max-width: 720px) {
