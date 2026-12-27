@@ -4,7 +4,7 @@
 - The site describes work and skills only, with no availability or future-plan statements.
 - Page order: Home, Skills, Experience, Projects, Research, Education, About.
 - Three projects: Montola School (detailed, with architecture), JLPTVerse, Conference Management System. Montola School and JLPTVerse were built solo.
-- JLPTVerse links to its own domain, https://www.jlptverse.com (replaced jlptverse.pages.dev).
+- JLPTVerse links to its own domain, https://jlptverse.com (replaced jlptverse.pages.dev). The project link carries `?utm_source=portfolio` so JLPTVerse can count visits from here; the plain link in `index.html` has no tag, for search engines.
 - Skills: a short main list, the rest under "Extras".
 - Research is written in the past tense, with no claimed results or completion.
 - Education lists university only.
